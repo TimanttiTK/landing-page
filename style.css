@@ -1,0 +1,149 @@
+img {
+    width: 220px;
+    height: 100px;
+}
+.hook img {
+    width: 700px;
+    height: 350px;
+}
+.info img {
+    width: 150px;
+    height: 150px;
+    border-radius: 25px;
+    border: 4px solid #3882F6;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.subtext h1 {
+    font: 900;
+    font-size: 48px;
+    color: #F9FAF8;
+    width: 350px;
+}
+.subtext p {
+    font-size: 18px;
+    color: #F9FAF8;
+    width: 500px;
+}
+.first-section {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 300px;
+    padding-bottom: 100px;
+    padding-top: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-links {
+    display: flex;
+    gap: 16px;
+}
+
+.hook {
+    display: flex;
+    justify-content: space-between;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    text-align: center;
+}
+
+.footer,
+.first-section {
+    background-color: #1F2937;
+    color: white;
+    flex: 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 24px;
+}
+.second {
+    display: flex;
+    flex-direction: column;
+}
+
+.second h1 {
+    padding-top: 50px;
+    align-self: center;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900;
+}
+.references {
+    padding: 48px 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 50px 510px;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    flex-wrap: wrap;
+}
+.the-quote{
+    font-style: italic;
+    align-self: flex-start;
+    font-size: 36px;
+    text-wrap: wrap;
+    font-weight: 300;
+    color: #1F2937;
+}
+.author {
+    font-weight: bold;
+    font-size: 20px;
+    align-self: flex-end;
+}
+.box h2,
+.box p {
+    margin: 0;
+}
+.booking {
+    background-color: #3882F6;
+    margin: 50px 290px;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    border-radius: 8px;
+}
+
+.box {
+    padding: 36px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 8px 24px;
+    align-self: center;
+    background-color: #3882F6;
+    color: white;
+    border: 2px solid #E5E7EB;
+}
